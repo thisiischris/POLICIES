@@ -60,7 +60,7 @@ If Dryveway's data practices change (for example, if a future version adds optio
 
 ## Contact
 
-Questions about this policy, or about the app in general, can be sent to **support+dryveway@signatureapps.app**.
+Questions about this policy, or about the app in general, can be sent to **dryveway@signatureapps.app**.
 
 ## About the app
 

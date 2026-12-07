@@ -88,7 +88,7 @@ If anything here changes, the update will be noted in the app's release notes.
 
 ## Questions?
 
-Reach out anytime at **support+staqqed@signatureapps.app**.
+Reach out anytime at **staqqed@signatureapps.app**.
 
 ---
 
