@@ -44,7 +44,7 @@ No account creation. No behavioural or cross-app tracking. Optional push notific
 
 Factor Feed is an informational app. There is no brokerage, no trading, no portfolio linking, no real-money transactions. Nothing here is a recommendation to buy, sell, or hold any security. Verify any number against the original source before making decisions.
 
-Support: [support+factorfeed@signatureapps.app](mailto:support+factorfeed@signatureapps.app)
+Support: [factorfeed@signatureapps.app](mailto:factorfeed@signatureapps.app)
 
 ## About Factor Feed
 
@@ -53,7 +53,7 @@ Support: [support+factorfeed@signatureapps.app](mailto:support+factorfeed@signat
 
 ## Contact & support
 
-If you experience any issues with the app or have questions about anything else, please reach out at [support+factorfeed@signatureapps.app](mailto:support+factorfeed@signatureapps.app).
+If you experience any issues with the app or have questions about anything else, please reach out at [factorfeed@signatureapps.app](mailto:factorfeed@signatureapps.app).
 
 ## License
 
