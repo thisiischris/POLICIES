@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**Last updated:** July 2026
+**Last updated:** December 2026
 
 Staqqed is a personal credit card wallet app. This page explains how your information is handled when you use it.
 
@@ -8,9 +8,9 @@ Staqqed is a personal credit card wallet app. This page explains how your inform
 
 ## The short version
 
-**Your card data never leaves your phone.** Everything you enter — card details, balances, rewards, everything — stays in local storage on your device. There are no accounts to create and no servers Staqqed sends your card data to.
+**We never see your card data.** Everything you enter — card details, balances, rewards, everything — is stored on your device. On iPhone, a backup copy is also saved to your own iCloud Drive unless you turn that off (see "iCloud Backup" below). There are no accounts to create, and Staqqed has no servers that receive your card data.
 
-The only network activity in the app is processing an optional one-time purchase (see "In-app purchases" below), which is handled by Apple and our payments provider, RevenueCat — not by us.
+Beyond that backup, the app goes online to process and verify optional Staqqed Pro purchases, handled by Apple and our payments provider, RevenueCat (see "In-app purchases" below), and to check for app updates through Expo. Neither involves your card data.
 
 ---
 
@@ -26,33 +26,54 @@ When you add a card, you might fill in things like:
 - Perks and credits
 - The last four digits or expiration date (optional)
 
-All of this lives only on your device. It is never transmitted anywhere.
+All of this is stored on your device. The only copy the app sends anywhere automatically is the iCloud backup described below, which goes to your own iCloud Drive.
 
 ---
 
 ## Where it's stored
 
-Your card data is saved in your phone's private local storage (AsyncStorage). No other app can read it, and it never touches the internet.
+Your card data is saved in your phone's private local storage (AsyncStorage), which other apps can't read.
 
-If you delete the app, your data is deleted with it. You can also remove everything yourself from within the app at any time.
+If you delete the app, the data on your phone is deleted with it. A backup in your iCloud Drive stays there until you delete it. You can also remove your cards from within the app at any time.
+
+---
+
+## iCloud Backup
+
+On iPhone, if you're signed in to iCloud with iCloud Drive available, Staqqed automatically saves a copy of your card data to your iCloud Drive after you make changes. It's there so you can restore your cards if you lose or replace your phone.
+
+- **It's on by default.** You can turn it off anytime with the iCloud Backup switch under Data & backup. Turning it off stops new copies but doesn't delete the one already saved.
+- **What's included:** your cards and the details you entered for them, including the last four digits if you added them. The card's Notes field and your security questions are not included.
+- **Where it goes:** your own iCloud account. Staqqed has no access to it. Apple stores it under [Apple's privacy policy](https://www.apple.com/legal/privacy/).
+- **How to delete it:** open the Files app, go to iCloud Drive › Staqqed, and delete "Staqqed Backup.json". If you set up Staqqed again on a new phone, an earlier backup may also be kept there as a separate dated file. Turn the switch off first, or the app will save a new copy.
 
 ---
 
 ## Internet access
 
-Staqqed's core wallet features work entirely offline — adding, editing, and viewing cards makes no network requests at all. There are no analytics, no crash reporting, and no ads.
+Staqqed's core wallet features work offline — you can add, edit, and view cards without a connection. There are no analytics, no crash reporting, and no ads.
 
-The one exception is unlocking **Staqqed Lifetime** (see below), which requires a network connection to process the purchase and verify your entitlement.
+The app uses the internet for three things:
+
+- **iCloud Backup** (see above), if it's on
+- **Staqqed Pro** (see below), to process purchases and verify your entitlement
+- **App updates**, which are checked for and downloaded through Expo. No card data is included. See [Expo's privacy policy](https://expo.dev/privacy).
 
 ---
 
 ## In-app purchases
 
-Staqqed offers an optional, one-time "Lifetime" purchase that unlocks unlimited cards, data export/backup, the payoff calculator, and premium reminders. There is no subscription and no recurring charge.
+Staqqed offers an optional upgrade, **Staqqed Pro**, that unlocks unlimited cards, data export/backup, the payoff calculator, and premium reminders. You can get it in one of three ways:
 
-This purchase is processed by the App Store and managed using **RevenueCat**, a third-party subscription/purchase platform. When you make or restore a purchase, RevenueCat receives an anonymous device/purchase identifier and your transaction receipt from Apple in order to verify and store your entitlement status. RevenueCat does not receive any of your card data — it only ever sees purchase-related information. See [RevenueCat's privacy policy](https://www.revenuecat.com/privacy) for details on how they handle that data.
+- **Monthly** — a subscription that renews every month
+- **Annual** — a subscription that renews every year
+- **Lifetime** — a one-time purchase with no recurring charge
 
-If you never purchase Staqqed Lifetime, this SDK still initializes on launch to check whether you already own it (e.g. after reinstalling), which involves a network request to RevenueCat with the same anonymous device identifier — no card data is ever included.
+Current prices are shown in the app before you buy. Subscriptions renew automatically unless you cancel at least 24 hours before the current period ends. You can manage or cancel a subscription anytime in your App Store account settings.
+
+Purchases are processed by the App Store and managed using **RevenueCat**, a third-party subscription/purchase platform. When you make or restore a purchase, or a subscription renews, RevenueCat receives an anonymous device/purchase identifier and your transaction receipt from Apple in order to verify and store your entitlement status. RevenueCat does not receive any of your card data — it only ever sees purchase-related information. See [RevenueCat's privacy policy](https://www.revenuecat.com/privacy) for details on how they handle that data.
+
+If you never purchase Staqqed Pro, this SDK still initializes on launch to check whether you already own it (e.g. after reinstalling), which involves a network request to RevenueCat with the same anonymous device identifier — no card data is ever included.
 
 ---
 
@@ -64,7 +85,7 @@ Staqqed lets you hide balances and limits with one tap, and use Face ID (or your
 
 ## Reminders and notifications
 
-If you unlock Staqqed Lifetime, you can enable reminders for due dates, promo APR expiration, annual fees, rotating categories, and milestones. These notifications are scheduled and delivered entirely on your device using local (not push) notifications — nothing is sent to a server to generate or trigger them.
+If you unlock Staqqed Pro, you can enable reminders for due dates, promo APR expiration, annual fees, rotating categories, and milestones. These notifications are scheduled and delivered entirely on your device using local (not push) notifications — nothing is sent to a server to generate or trigger them.
 
 ---
 

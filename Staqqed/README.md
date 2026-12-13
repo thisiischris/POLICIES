@@ -1,6 +1,6 @@
 # Staqqed — Your Cards, Finally Organized
 
-**Staqqed** is the credit card wallet you've always wanted. Add all your cards in one place and instantly see what each one earns, what you owe, when payments are due, and how much your rewards and perks are actually worth. No account required. No internet needed. Your data never leaves your phone.
+**Staqqed** is the credit card wallet you've always wanted. Add all your cards in one place and instantly see what each one earns, what you owe, when payments are due, and how much your rewards and perks are actually worth. No account required. Works offline. Your card data stays on your phone and, if you use iCloud Backup, in your own iCloud Drive.
 
 ---
 
@@ -36,9 +36,10 @@ Most people carry 3–6 credit cards and can barely remember which one earns the
 
 ### Privacy Built In
 - One-tap balance masking hides all numbers when you need discretion — reveal with Face ID / device biometrics, never a password stored anywhere
-- Your card data is 100% local — no accounts, no cloud sync, no tracking of any kind
+- Your card data is stored on your device — no accounts, no tracking of any kind
+- Automatic iCloud Backup saves a copy to your own iCloud Drive, so you can restore your cards on a new iPhone. It's on by default, and you can turn it off anytime
 
-### Reminders (Lifetime)
+### Reminders (Pro)
 - Local, on-device notifications for payment due dates, promo APR expiration, annual fees, rotating category resets, and sign-up bonus/milestone deadlines
 - Nothing is scheduled through a server — reminders are generated and fired entirely on your phone
 
@@ -49,9 +50,9 @@ Most people carry 3–6 credit cards and can barely remember which one earns the
 ### Bulk Import
 - Already have your cards in a spreadsheet? Import them all at once from Excel or CSV
 
-### Free vs. Lifetime
+### Free vs. Pro
 - Free tier tracks up to 3 cards, with full access to the core wallet experience
-- **Staqqed Lifetime** is a one-time in-app purchase (no subscription) that unlocks: unlimited cards, export/backup of your data, the payoff calculator, promo/intro APR tracking, and premium reminders
+- **Staqqed Pro** is available as a monthly or annual subscription, or as a one-time Lifetime purchase. It unlocks: unlimited cards, export/backup of your data, the payoff calculator, promo/intro APR tracking, and premium reminders
 - Purchases are processed via the App Store and managed with RevenueCat — see the Privacy Policy for what that involves
 
 ---
