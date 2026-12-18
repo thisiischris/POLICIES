@@ -14,7 +14,7 @@ By using the App, you acknowledge this Policy. If you do not agree, please disco
 
 The App does not require you to create a user account. We do not collect your name, email address, or similar profile information through a sign-in flow for use in our own customer database.
 
-The production App does not include third-party advertising SDKs, cross-app behavioral tracking, or sale of personal information for targeted advertising. The exceptions are RevenueCat, which processes optional Factor Feed Pro subscription/purchase status (see "Subscriptions (Factor Feed Pro)" below), and Google's Gemini API, which processes questions you send to Ask Factor Feed (see "Ask Factor Feed (AI chat)" below).
+The production App does not include third-party advertising SDKs, cross-app behavioral tracking, or sale of personal information for targeted advertising. The exceptions are RevenueCat, which processes optional Factor Feed Pro subscription/purchase status (see "Subscriptions (Factor Feed Pro)" below), Google's Gemini API, which processes questions you send to Ask Factor Feed (see "Ask Factor Feed (AI chat)" below), and Expo's EAS Observe, which processes app performance and error data (see "Analytics and diagnostics" below).
 
 ## Information stored on your device
 
@@ -66,7 +66,16 @@ Where the App opens external web pages (for example, news or feed links), those 
 
 ## Analytics and diagnostics
 
-The production Factor Feed app distributed on the App Store and Google Play does not integrate third-party crash-reporting or behavioral analytics SDKs, and does not automatically send crash reports or usage analytics to us. If we add such a service in the future, we will update this Policy and the store listing before enabling it.
+The App uses EAS Observe, a performance monitoring service from Expo (650 Industries, Inc.), so we can find slow launches, slow screens and app errors. The App does not include behavioral analytics or advertising SDKs, and we do not use this data to build a profile of you, for advertising, or to track you across other apps.
+
+When you use the App, EAS Observe collects the following and sends it to Expo:
+
+- **Performance timings:** how long the App takes to launch, to draw its first screen and to become usable, overall and for each screen you open, with that screen’s name and its on-screen selection (for example, which indicator or U.S. state is open).
+- **App errors:** errors in the App’s code that it does not handle, with the error message and where in the code it happened.
+- **Device and network conditions:** app version, device model, operating system version, how smoothly the screen draws, battery level and charging state, low-power and thermal state, connection type (such as Wi-Fi or cellular), and summary counts and timings of the network requests made during launch, including the host name of the slowest one.
+- **A random install identifier:** created when the App is installed, used to group events from the same installation. It changes if you reinstall the App and is not linked to your name, email address, or Apple or Google account.
+
+Expo processes this data under its own privacy policy.
 
 ## Children’s privacy
 
