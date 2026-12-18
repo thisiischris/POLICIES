@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**Effective Date: November 13, 2026**
+**Effective Date: December 18, 2026**
 
 Factor Feed does not require a user account. Most preferences and cached data stay on your device; uninstalling the App removes that local data. If you enabled push notifications, we also stored a device push token and alert preferences on our servers so delivery could work — turn off Notification Alerts in Settings (or revoke system notification permission) to stop using that token, and email factorfeed@signatureapps.app or use Contact Support in Settings if you want confirmation of server-side deletion beyond uninstall.
 
@@ -14,7 +14,7 @@ By using the App, you acknowledge this Policy. If you do not agree, please disco
 
 The App does not require you to create a user account. We do not collect your name, email address, or similar profile information through a sign-in flow for use in our own customer database.
 
-The production App does not include third-party advertising SDKs, cross-app behavioral tracking, or sale of personal information for targeted advertising. The one exception is RevenueCat, which processes optional Factor Feed Pro subscription/purchase status — see "Subscriptions (Factor Feed Pro)" below.
+The production App does not include third-party advertising SDKs, cross-app behavioral tracking, or sale of personal information for targeted advertising. The exceptions are RevenueCat, which processes optional Factor Feed Pro subscription/purchase status (see "Subscriptions (Factor Feed Pro)" below), and Google's Gemini API, which processes questions you send to Ask Factor Feed (see "Ask Factor Feed (AI chat)" below).
 
 ## Information stored on your device
 
@@ -50,6 +50,16 @@ If you turn off Notification Alerts, the App registers your choice with the serv
 
 Factor Feed is free to use; an optional auto-renewing subscription, Factor Feed Pro, unlocks additional features. Purchases are processed by Apple's App Store and by [RevenueCat](https://www.revenuecat.com/privacy), which we use to validate receipts and manage subscription entitlement status. RevenueCat receives a device/app identifier and your purchase/subscription state; it does not receive your name, email, or payment card details, which are handled entirely by Apple. We do not sell or share this data with advertisers. See RevenueCat's own privacy policy for how it processes this information. You can view or cancel your subscription at any time in iOS Settings → your name → Subscriptions.
 
+## Ask Factor Feed (AI chat)
+
+Ask Factor Feed is an optional AI chat included with Factor Feed Pro. When you send a question, the App sends the text of your question and the earlier messages in that conversation, together with a random install identifier, to our backend API on Cloudflare Workers. We use the install identifier only to count questions per device per day, keeping the identifier, the date and the count; it is not sent to Google.
+
+Our backend sends the conversation text, along with current economic indicator values, to Google’s Gemini API to generate the answer. We do not store your questions or the answers on our servers, and the conversation is cleared from the App when you leave the chat screen.
+
+Google processes these requests under the Gemini API Additional Terms of Service and Google’s Privacy Policy. Because we use Google’s unpaid Gemini API tier, Google may use what you submit and the answers to improve its products, and human reviewers may read them. Do not enter your name, account numbers or other personal or sensitive information in the chat.
+
+If you use voice input, your device’s speech recognition turns your speech into text and may send audio to Apple or Google under their own terms; only the resulting text is sent, and only when you send it. Ask Factor Feed is not available in the European Economic Area, the United Kingdom or Switzerland.
+
 ## Links and embedded browsing
 
 Where the App opens external web pages (for example, news or feed links), those pages are opened in the system browser or an in-app browser session provided by the platform. Those sites are governed by their own privacy policies, not this Policy.
@@ -78,7 +88,7 @@ We use industry-standard transport security (HTTPS) for network calls. API keys 
 
 ## Changes to this Policy
 
-We may update this Privacy Policy from time to time to reflect changes in the App, legal requirements, or data practices. When we make material changes, we will revise the Effective Date at the top of this Privacy Policy (currently November 13, 2026). Continued use of the App after an update constitutes acceptance of the revised Policy where permitted by law.
+We may update this Privacy Policy from time to time to reflect changes in the App, legal requirements, or data practices. When we make material changes, we will revise the Effective Date at the top of this Privacy Policy (currently December 18, 2026). Continued use of the App after an update constitutes acceptance of the revised Policy where permitted by law.
 
 ## Contact
 

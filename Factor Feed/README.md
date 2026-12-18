@@ -32,13 +32,14 @@ An optional auto-renewing subscription, **Factor Feed Pro** ($2.99/month or $29.
 • State-level premium data: Cost of Living, GDP per Capita, Labor Force Participation Rate, 2BR Fair Market Rent, Poverty Rate, Real Estate & Business, and Fiscal Health & Forecast
 • Unlimited access to the Terminal — every category and widget detail overlay
 • Unlimited tracked indicators (free tier: 5)
+• Ask Factor Feed — an AI macro analyst (powered by Google Gemini) that answers questions about the Fed, rates, inflation and your money with live data and charts. Not available in the EEA, UK or Switzerland; 18+.
 • Pro Alerts — push notifications for Macro Alerts, Upcoming Release alerts, per-indicator data-release alerts, and Fear & Greed Index extreme-zone alerts (stock and crypto)
 
 Purchases are processed via [RevenueCat](https://www.revenuecat.com/), which validates App Store receipts; no purchase or payment data is sold or shared with advertisers.
 
 — PRIVATE BY DEFAULT —
 
-No account creation. No behavioural or cross-app tracking. Optional push notifications for indicator alerts (off by default — only on if you enable them in Settings). Subscription/purchase state is processed via RevenueCat for entitlement management. Works offline using locally cached data.
+No account creation. No behavioural or cross-app tracking. Optional push notifications for indicator alerts (off by default — only on if you enable them in Settings). Subscription/purchase state is processed via RevenueCat for entitlement management. Works offline using locally cached data. Questions you send to Ask Factor Feed (Pro) go to Google’s Gemini API to generate answers; we don’t store them.
 
 — NOT INVESTMENT ADVICE —
 
