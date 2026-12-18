@@ -54,7 +54,7 @@ Factor Feed is free to use; an optional auto-renewing subscription, Factor Feed 
 
 Ask Factor Feed is an optional AI chat included with Factor Feed Pro. When you send a question, the App sends the text of your question and the earlier messages in that conversation, together with a random install identifier, to our backend API on Cloudflare Workers. We use the install identifier only to count questions per device per day, keeping the identifier, the date and the count; it is not sent to Google.
 
-Our backend sends the conversation text, along with current economic indicator values, to Google’s Gemini API to generate the answer. We do not store your questions or the answers on our servers, and the conversation is cleared from the App when you leave the chat screen.
+Our backend sends the conversation text, along with current economic indicator values, to Google’s Gemini API to generate the answer. We do not store your questions or the answers on our servers. The conversation is kept only in the App’s memory and is cleared when you close the App.
 
 Google processes these requests under the Gemini API Additional Terms of Service and Google’s Privacy Policy. Because we use Google’s unpaid Gemini API tier, Google may use what you submit and the answers to improve its products, and human reviewers may read them. Do not enter your name, account numbers or other personal or sensitive information in the chat.
 
