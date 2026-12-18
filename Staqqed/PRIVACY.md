@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**Last updated:** December 2026
+**Last updated:** December 18, 2026
 
 Staqqed is a personal credit card wallet app. This page explains how your information is handled when you use it.
 
@@ -10,7 +10,7 @@ Staqqed is a personal credit card wallet app. This page explains how your inform
 
 **We never see your card data.** Everything you enter — card details, balances, rewards, everything — is stored on your device. On iPhone, a backup copy is also saved to your own iCloud Drive unless you turn that off (see "iCloud Backup" below). There are no accounts to create, and Staqqed has no servers that receive your card data.
 
-Beyond that backup, the app goes online to process and verify optional Staqqed Pro purchases, handled by Apple and our payments provider, RevenueCat (see "In-app purchases" below), and to check for app updates through Expo. Neither involves your card data.
+Beyond that backup, the app goes online to process and verify optional Staqqed Pro purchases, handled by Apple and our payments provider, RevenueCat (see "In-app purchases" below), to check for app updates through Expo, and to send performance and crash diagnostics to Expo Observe (see "Internet access" below). None of these involve your card data.
 
 ---
 
@@ -51,13 +51,14 @@ On iPhone, if you're signed in to iCloud with iCloud Drive available, Staqqed au
 
 ## Internet access
 
-Staqqed's core wallet features work offline — you can add, edit, and view cards without a connection. There are no analytics, no crash reporting, and no ads.
+Staqqed's core wallet features work offline — you can add, edit, and view cards without a connection. There are no ads and no tracking.
 
-The app uses the internet for three things:
+The app uses the internet for four things:
 
 - **iCloud Backup** (see above), if it's on
 - **Staqqed Pro** (see below), to process purchases and verify your entitlement
 - **App updates**, which are checked for and downloaded through Expo. No card data is included. See [Expo's privacy policy](https://expo.dev/privacy).
+- **Performance and crash diagnostics**, sent to Expo Observe, a service run by Expo. This covers how long the app takes to start and to load each screen, the names of the screens you open, error and crash reports, your device model, OS version, and language, the app version, a random ID for this install of the app, battery, network, and thermal state at startup, and the web address of the slowest server the app contacted. Like any connection, it also shares your IP address, which Expo uses to work out your country. Your card data and card IDs are not included. Expo keeps this data for about 90 days, doesn't use it for advertising, and doesn't link it to your identity.
 
 ---
 
