@@ -1,10 +1,10 @@
-# Deletes a PR's branch once it merges into preview. Never deletes main, preview or BackUp.
+# Deletes a PR's branch once it merges into main or preview. Never deletes main, preview or BackUp.
 name: Delete merged branch
 
 on:
   pull_request:
     types: [closed]
-    branches: [preview]
+    branches: [main, preview]
 
 permissions:
   contents: write
