@@ -1,0 +1,25 @@
+# Deletes a PR's branch once it merges into preview. Never deletes main, preview or BackUp.
+name: Delete merged branch
+
+on:
+  pull_request:
+    types: [closed]
+    branches: [preview]
+
+permissions:
+  contents: write
+
+jobs:
+  delete:
+    if: >-
+      github.event.pull_request.merged &&
+      github.event.pull_request.head.repo.full_name == github.repository &&
+      !contains(fromJSON('["main","preview","backup"]'), github.event.pull_request.head.ref)
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          BRANCH: ${{ github.event.pull_request.head.ref }}
+        run: |
+          out=$(gh api -X DELETE "repos/$GITHUB_REPOSITORY/git/refs/heads/$BRANCH" 2>&1) && exit 0
+          case "$out" in *"Reference does not exist"*) echo "Already deleted";; *) echo "$out"; exit 1;; esac
