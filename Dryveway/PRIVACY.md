@@ -8,9 +8,13 @@ Dryveway is a vehicle maintenance tracker that keeps your data on your device an
 
 Everything you enter — vehicles, mileage, VIN, license plate, service history, notes, costs, and settings — is stored on your device, along with any photos and documents you attach. If backup is on, a copy is also kept in your own iCloud or Google account, as described below. Dryveway has no user accounts, and apart from the questions you choose to ask the mechanic (see below), nothing from your garage reaches our server, so we (the developers) have no access to it.
 
-## Photos
+## Photos and camera
 
-Dryveway opens your photo library only when you tap to pick an image. The photos you choose are stored with your other vehicle data and included in the backups described below. They are never sent to us, except a photo you attach to a mechanic question (see below).
+Dryveway opens your photo library or camera only when you tap to add an image: a vehicle photo, a receipt, a document, or a photo for the mechanic. The photos are stored with your other vehicle data and included in the backups described below. They are never sent to us, except a photo you attach to a mechanic question (see below).
+
+## Receipt scanning
+
+Scanning a receipt reads its text on your device. The photo and its text aren't sent anywhere.
 
 ## Location
 
@@ -46,6 +50,8 @@ If you tap "Choose exact model" when adding or editing a vehicle, its make and y
 
 When you add a vehicle and tap "Look up VIN" or enter a full VIN in the make search, that VIN is sent to NHTSA to fill in the year, make, model, and trim.
 
+In Fault Codes, the My car view sends the vehicle's year, make, and model to NHTSA's public complaints database to show what owners report.
+
 ## Affiliate links
 
 A few screens include optional links to other sites: a parts search on maintenance items and an OBD-II scanner link on the Fault Codes screen (via Amazon Associates), and a vehicle history report link in the Glovebox (via VinspectorAI). They only open when you tap them. The parts search includes the vehicle's year, make, and model and the part name, so Amazon can show parts that fit; the other links include no vehicle details. We may earn a commission if you buy something. Once you leave the app, the destination site's own privacy policy applies.
@@ -79,6 +85,10 @@ Dryveway has no advertising, doesn't track you across apps, and we don't sell yo
 ## Deleting your data
 
 Deleted vehicles move to Trash for 30 days and are then permanently removed. Uninstalling the app removes the data stored on your device, but not your backups or exported files. On iPhone, the mechanic's random ID stays in the Keychain after you delete the app. Delete the iCloud Drive copy in the Files app, and manage device backups in your iCloud or Google account settings.
+
+## Children's privacy
+
+Dryveway is not directed at children and does not knowingly collect personal information from children.
 
 ## Changes to this policy
 
