@@ -1,62 +1,88 @@
 # Privacy Policy
 
-_Last updated: 2026-11-20_
+_Last updated: 2026-12-19_
 
-Dryveway is an offline-first vehicle maintenance tracker. This policy explains what data the app uses and, just as important, what it doesn't.
+Dryveway is a vehicle maintenance tracker that keeps your data on your device and in your own backups. This policy explains what data the app uses, when anything leaves your device, and your choices. Backup details below apply to version 1.1.3 and later.
 
 ## Data storage
 
-All data you enter — vehicles, mileage, service history, notes, costs, and settings — is stored locally on your device using AsyncStorage. Dryveway has no backend server and no user accounts. Your data is never transmitted off your device, and we (the developers) have no access to it.
+Everything you enter — vehicles, mileage, VIN, license plate, service history, notes, costs, and settings — is stored on your device, along with any photos and documents you attach. If backup is on, a copy is also kept in your own iCloud or Google account, as described below. Dryveway has no user accounts, and apart from the questions you choose to ask the mechanic (see below), nothing from your garage reaches our server, so we (the developers) have no access to it.
 
 ## Photos
 
-If you attach a photo to a vehicle, Dryveway accesses your device's photo library only when you tap to pick an image. Photos are stored locally alongside your other vehicle data and are never uploaded anywhere.
+Dryveway opens your photo library only when you tap to pick an image. The photos you choose are stored with your other vehicle data and included in the backups described below. They are never sent to us, except a photo you attach to a mechanic question (see below).
 
 ## Location
 
-When you log or edit a service, you can tap to fill in the service location from where you are. Only then does Dryveway ask for location access "While Using the App", read your current position once, and convert it to a street address using your device's built-in geocoding service (on iOS, Apple's). The resulting address is saved with that service record on your device; your coordinates are not stored.
+When you log or edit a service, you can have Dryveway fill in the service location. This uses your current location once, with your permission, and your phone's own location service (from Apple or Google) turns it into an address. Only the address is saved, with that service record. Dryveway doesn't track your location in the background.
 
-Dryveway never accesses your location in the background and does not use motion or fitness data.
+## Dictation
 
-## Mileage estimates
-
-If you turn on Estimate mileage for a vehicle, Dryveway projects that vehicle's odometer from the driving rate you enter (miles or kilometers per year or month) and your last recorded reading, so maintenance can come due between updates. This is simple arithmetic done on your device — it does not track your driving, location, or movement.
+If you tap the microphone in the mechanic chat to dictate a question, Dryveway asks for microphone and speech recognition access. Your phone's speech service (from Apple or Google) turns your voice into text, which can happen on their servers, and Dryveway receives only the text.
 
 ## Notifications
 
-Dryveway schedules local, on-device notifications to remind you about upcoming maintenance and registration renewals, and (unless you turn it off in Settings) a weekly reminder to update your mileage. These reminders are generated and delivered entirely on your phone — no notification content or scheduling data is sent to any external service.
+Reminders about maintenance, registration, mileage, and recalls are created and delivered on your phone. We don't send them from a server.
 
-## Backup and export
+## Backups
 
-Dryveway can export your data to a CSV file, which you choose to save or share using your device's standard share sheet (for example, to email it to yourself, save it to a cloud-synced folder, or AirDrop it). This only happens when you tap "Export data" — Dryveway itself never sends this file anywhere.
+**iCloud Drive (iPhone and iPad).** "Back up to iCloud" is on by default. It automatically saves a full copy of your garage, including photos and documents, to the Dryveway folder in your own iCloud Drive. You can turn it off any time in Settings → Data. Turning it off stops new backups; a copy already in iCloud Drive stays there until you delete it in the Files app.
 
-If Auto Backup is turned on, Dryveway silently keeps a single CSV file (and your vehicle photos) up to date in the app's own document storage. On iOS, this file and your photos are visible in the Files app under On My iPhone → Dryveway, which lets you access, copy, or move them yourself — but Dryveway does not transmit them anywhere on its own.
+**iCloud Backup (iPhone and iPad).** If your device's own iCloud Backup is on, it includes Dryveway's data too. You control this in your device's iCloud settings, separately from the Dryveway setting.
 
-## Official recall checks
+**Google account backup (Android).** If backup is on in your phone's settings, Android saves Dryveway's data, photos, and documents to your Google account. Android skips the backup when the data is over 25 MB. You control this in your phone's backup settings.
 
-Tapping "Check official recalls" in a vehicle's Glovebox sends your saved VIN (or year, make, and model if no VIN is saved) to the public NHTSA recall database to look up that vehicle's recalls. This only happens when you tap that button — Dryveway never checks recalls in the background.
+These backups are stored by Apple or Google under your account and their privacy policies. We can't see them.
 
-## Vehicle and maintenance data lookups
+## Exports
 
-When you add or edit a vehicle, Dryveway may look up the exact model names for the make and year you chose from the public NHTSA vehicle database. Only the make and model year are sent.
+You can export a full backup (ZIP) or a spreadsheet (CSV) and choose where to save or share it. Dryveway doesn't send exported files anywhere on its own.
 
-Dryveway also periodically downloads its catalog of recommended maintenance intervals from a public file hosted on GitHub, so intervals can be corrected without an app update. This is a plain file download — no vehicle or personal data is included.
+## Recall checks and model lookup
+
+A recall check sends a vehicle's saved VIN (or its year, make, and model if there's no valid VIN) to the U.S. National Highway Traffic Safety Administration (NHTSA). Checks run when you tap "Check now" in a vehicle's Glovebox and, while "Weekly recall check" is on, about once a week per vehicle, in the background or when you open the app. Weekly checks are on by default; turn them off in Settings → Reminders and checks only run when you tap the button.
+
+If you tap "Choose exact model" when adding or editing a vehicle, its make and year are sent to NHTSA to list matching models.
+
+When you add a vehicle and tap "Look up VIN" or enter a full VIN in the make search, that VIN is sent to NHTSA to fill in the year, make, model, and trim.
 
 ## Affiliate links
 
-A few screens include optional outbound links to other sites: a parts search on maintenance items and an OBD-II scanner link on the Fault Codes screen (via Amazon Associates), and a vehicle history report link in the Glovebox (via VinspectorAI). These are plain links that only open when you tap them — Dryveway doesn't send any vehicle or personal data through them, and only earns a commission if you follow one and complete a purchase. Once you leave the app through one of these links, the destination site's own privacy policy applies.
+A few screens include optional links to other sites: a parts search on maintenance items and an OBD-II scanner link on the Fault Codes screen (via Amazon Associates), and a vehicle history report link in the Glovebox (via VinspectorAI). They only open when you tap them. The parts search includes the vehicle's year, make, and model and the part name, so Amazon can show parts that fit; the other links include no vehicle details. We may earn a commission if you buy something. Once you leave the app, the destination site's own privacy policy applies.
 
-## Third parties
+## App updates and reference data
 
-Dryveway does not integrate with analytics, advertising, or crash-reporting services, and does not share data with any third party on its own. The only outbound network requests are the ones described above: converting your location to an address when you ask it to, NHTSA model and recall lookups, the maintenance-interval catalog download, and affiliate links you explicitly tap. As with any internet request, the services receiving them can see your device's IP address. Your vehicles, service history, notes, and photos never leave your device.
+Dryveway checks Expo's update service for app updates, and downloads average ownership-cost figures from GitHub. These requests don't include anything from your garage. Like any internet request, they share basic technical information such as your IP address with those services.
+
+## Feedback
+
+"Submit Feedback" opens a message in your own mail app, and nothing is sent until you send it. Your app version and device details are included only if you turn that option on. We receive whatever is in the email, including your email address.
+
+## Dryveway Plus subscriptions
+
+Dryveway Plus is bought through the App Store or Google Play, which handle the payment. Dryveway uses RevenueCat to check whether your subscription is active. RevenueCat receives a random ID created for this install, your purchase receipts from Apple or Google, and basic device details such as the app version and country of your store account. It receives nothing from your garage. Apple, Google, and RevenueCat each apply their own privacy policies.
+
+## The mechanic (Dryveway Plus)
+
+When you ask the mechanic a question, the app sends your question and the conversation so far to Dryveway's server, along with the vehicle's year, make, model, trim, mileage, its 50 most recent services (date, mileage, name and a shortened version of any note on them), its 10 most recent notes (shortened), and its open recalls. If the vehicle has an owner's manual PDF in the Vault, it also sends the passages that match your question. When you ask about common problems, the app looks up NHTSA's public owner complaints for the vehicle's year, make and model and sends a summary of them too. A photo you attach to a question is shrunk and sent too. It never sends the VIN, license plate, costs, locations or any other photos. The server passes this to Anthropic, which runs the Claude AI model that writes the answer. Dryveway doesn't store your questions, answers or photos, and Anthropic doesn't use them to train its models.
+
+To enforce usage limits, the server keeps counts linked to a scrambled form of your subscription ID, or of a random ID kept in your phone's secure storage: questions per day, deleted after 7 days, and questions, photo questions and the month's AI cost, deleted after the following month. It links a scrambled form of this install's ID to the scrambled subscription ID for up to 60 days after your last question, and remembers for up to 7 days whether that subscription is active. Like any website, the server sees your IP address, which it uses to slow down too many requests, and Cloudflare, which hosts it, may log it. Conversations are kept in the app's memory, not saved to your device, and are cleared when you start a new chat or close the app.
+
+## App performance and error reports
+
+To find slow screens and errors, Dryveway uses Expo Observe. It sends Expo how long the app takes to start and each screen to open, the screen names, error reports, the battery, heat, and network state at startup and which server was slowest to answer, along with a random ID for this install, the device model, operating system, language, and app version. It sends nothing from your garage: vehicle details, fault codes, and documents stay on your phone. Expo keeps your IP address and the country it comes from. Expo keeps this data for about three months, uses it only for Dryveway, and doesn't use it for advertising.
+
+## Advertising and tracking
+
+Dryveway has no advertising, doesn't track you across apps, and we don't sell your data.
 
 ## Deleting your data
 
-Uninstalling the app removes all locally stored data. There is no account to delete because none is created.
+Deleted vehicles move to Trash for 30 days and are then permanently removed. Uninstalling the app removes the data stored on your device, but not your backups or exported files. On iPhone, the mechanic's random ID stays in the Keychain after you delete the app. Delete the iCloud Drive copy in the Files app, and manage device backups in your iCloud or Google account settings.
 
 ## Changes to this policy
 
-If Dryveway's data practices change (for example, if a future version adds optional cloud sync), this policy will be updated to reflect that before the change ships.
+If Dryveway's data practices change, we'll update this page and the date at the top.
 
 ## Contact
 
