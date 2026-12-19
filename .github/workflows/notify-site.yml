@@ -1,4 +1,4 @@
-# Tells SignatureApp-Page to rebuild signatureapps.app when a policy changes on main.
+# Redeploys signatureapps.app (SignatureApp-Page's Deploy workflow on main) when a policy changes on main.
 name: Notify site
 
 on:
@@ -6,10 +6,12 @@ on:
     branches: [main]
     paths: ['**.md']
 
+permissions: {}
+
 jobs:
   notify:
     runs-on: ubuntu-latest
     steps:
       - env:
           GH_TOKEN: ${{ secrets.SITE_DEPLOY_TOKEN }}
-        run: gh api repos/thisiischris/SignatureApp-Page/dispatches -f event_type=policies-updated
+        run: gh api repos/thisiischris/SignatureApp-Page/actions/workflows/deploy.yml/dispatches -f ref=main
