@@ -1,12 +1,12 @@
 # Privacy Policy
 
-_Last updated: 2026-12-08_
+_Last updated: 2026-12-18_
 
 Memento+ is a private, on-device memory app. It keeps the facts, preferences and decisions your AI assistants should know about you, so you can hand them to ChatGPT, Claude or any other assistant. This policy explains what data the app uses and, just as important, what it doesn't.
 
 ## The short version
 
-Memento+ keeps everything on your iPhone. We don't collect, see, store or sell anything you put in it. There are no accounts, no servers, no analytics and no ads. Memento+ makes no network requests of its own.
+Memento+ keeps everything on your iPhone. We don't collect, see, store or sell anything you put in it. There are no accounts, no servers that receive your content, and no ads. The app goes online only to check for app updates through Expo and to send performance and crash diagnostics to Expo Observe (see "Performance and crash diagnostics" below). Neither includes anything you put in Memento+.
 
 ## Data storage
 
@@ -19,6 +19,14 @@ Exports you save go to Memento+'s folder in the Files app (On My iPhone → Meme
 Only what you choose to send. When you copy or share a profile, a skill or an export to an AI assistant or another app, that text goes where you send it, and the receiving service's privacy policy applies.
 
 Memento+ contains no AI. It doesn't send your data to any AI service on its own; your assistant only sees what you paste or share into it.
+
+## Performance and crash diagnostics
+
+To find and fix problems, Memento+ sends performance and crash diagnostics to Expo Observe, a service run by Expo. This covers how long the app takes to start and to load each screen, the kind of screen you open (like "a memory page", never what's on it), error and crash reports, your device model, OS version, and language, the app version, a random ID for this install of the app, battery, network, and thermal state at startup, and the web address of the slowest server the app contacted. Like any connection, it also shares your IP address, which Expo uses to work out your country.
+
+Your memories, profiles, skills, files, and anything you type or share are never included. Expo keeps this data for about 90 days, doesn't use it for advertising, and doesn't link it to your identity. See [Expo's privacy policy](https://expo.dev/privacy).
+
+App updates are checked for and downloaded through Expo. No content from the app is included.
 
 ## Clipboard
 
@@ -52,7 +60,7 @@ Any purchase is handled by Apple through the App Store. Memento+ checks with the
 
 ## Third parties
 
-Memento+ does not integrate with analytics, advertising or crash-reporting services, and does not share data with any third party.
+Memento+ does not integrate with analytics or advertising services. It uses Expo for app updates and for performance and crash diagnostics (see above), and never shares anything you put in Memento+ with a third party.
 
 ## Children
 
