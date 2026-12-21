@@ -28,14 +28,20 @@ jobs:
             case "${b,,}" in main|preview|backup) continue;; esac
             [ "$b" = "$default" ] && continue
             grep -qxF "$b" <<<"$open" && continue
-            if [[ $(gh api "repos/$repo/compare/$GITHUB_SHA...$sha" --jq .status) =~ ^(identical|behind)$ ]]; then
+            status=$(gh api "repos/$repo/compare/$GITHUB_SHA...$sha" --jq .status) ||
+              { echo "::warning::Skipped $b: compare failed"; continue; }
+            if [[ $status =~ ^(identical|behind)$ ]]; then
               why="tip is in preview"
             else
               merged=$(gh api -X GET "repos/$repo/pulls" -f state=closed -f base=preview -f head="${repo%%/*}:$b" \
-                --jq '.[] | select(.merged_at) | .head.sha')
+                --jq '.[] | select(.merged_at) | .head.sha') ||
+                { echo "::warning::Skipped $b: PR lookup failed"; continue; }
               grep -qxF "$sha" <<<"$merged" || continue
               why="merged into preview by PR"
             fi
-            gh api -X DELETE "repos/$repo/git/refs/heads/$b" >/dev/null
+            # Delete goes by name: skip the branch if it moved since it was checked.
+            now=$(gh api "repos/$repo/git/ref/heads/$b" --jq .object.sha) || { echo "::warning::Skipped $b: gone or unreadable"; continue; }
+            [ "$now" = "$sha" ] || { echo "Skipped $b: it moved during the run"; continue; }
+            gh api -X DELETE "repos/$repo/git/refs/heads/$b" >/dev/null || { echo "::warning::Could not delete $b"; continue; }
             echo "Deleted $b ($why)"
           done
