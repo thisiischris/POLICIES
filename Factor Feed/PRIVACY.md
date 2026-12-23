@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**Effective Date: December 18, 2026**
+**Effective Date: December 23, 2026**
 
 Factor Feed does not require a user account. Most preferences and cached data stay on your device; uninstalling the App removes that local data. If you enabled push notifications, we also stored a device push token and alert preferences on our servers so delivery could work — turn off Notification Alerts in Settings (or revoke system notification permission) to stop using that token, and email factorfeed@signatureapps.app or use Contact Support in Settings if you want confirmation of server-side deletion beyond uninstall.
 
@@ -40,7 +40,7 @@ Standard web servers and cloud platforms may automatically process technical met
 
 ## Notifications
 
-When you turn on Notification Alerts (or leave granular alert types enabled) and grant the operating system’s notification permission, the App obtains an Expo push token and sends it, together with your on/off preferences for each alert category, to our backend API on Cloudflare Workers using the same publishable API key as other API calls. Tokens are stored in our database only so we can deliver the notifications you asked for.
+When you turn on Notification Alerts (or leave granular alert types enabled) and grant the operating system’s notification permission, the App obtains an Expo push token and sends it, together with your on/off preferences for each alert category, to our backend API on Cloudflare Workers using the same publishable API key as other API calls. Tokens are stored in our database only so we can deliver the notifications you asked for. If you have Factor Feed Pro, the App also sends your RevenueCat app user identifier so our backend can confirm your subscription with RevenueCat; we store only whether you have Pro, not that identifier.
 
 Push delivery is relayed through Expo’s push notification service, which in turn uses Apple (APNs) on iOS and Google (FCM) on Android. Expo and those providers process technical identifiers needed to deliver messages; see their respective privacy notices for details.
 
@@ -52,7 +52,7 @@ Factor Feed is free to use; an optional auto-renewing subscription, Factor Feed 
 
 ## Ask Factor Feed (AI chat)
 
-Ask Factor Feed is an optional AI chat included with Factor Feed Pro. When you send a question, the App sends the text of your question and the earlier messages in that conversation, together with a random install identifier, to our backend API on Cloudflare Workers. We use the install identifier only to count questions per device per day, keeping the identifier, the date and the count; it is not sent to Google.
+Ask Factor Feed is an optional AI chat included with Factor Feed Pro. When you send a question, the App sends the text of your question and the earlier messages in that conversation, together with a random install identifier, to our backend API on Cloudflare Workers. We use the install identifier only to count questions per device per day, keeping the identifier, the date and the count; it is not sent to Google. The App also sends your RevenueCat app user identifier, which our backend uses only to confirm your subscription with RevenueCat; we do not store it or send it to Google.
 
 Our backend sends the conversation text, along with current economic indicator values, to Google’s Gemini API to generate the answer. We do not store your questions or the answers on our servers. The conversation is kept only in the App’s memory and is cleared when you close the App.
 
@@ -97,7 +97,7 @@ We use industry-standard transport security (HTTPS) for network calls. API keys 
 
 ## Changes to this Policy
 
-We may update this Privacy Policy from time to time to reflect changes in the App, legal requirements, or data practices. When we make material changes, we will revise the Effective Date at the top of this Privacy Policy (currently December 18, 2026). Continued use of the App after an update constitutes acceptance of the revised Policy where permitted by law.
+We may update this Privacy Policy from time to time to reflect changes in the App, legal requirements, or data practices. When we make material changes, we will revise the Effective Date at the top of this Privacy Policy (currently December 23, 2026). Continued use of the App after an update constitutes acceptance of the revised Policy where permitted by law.
 
 ## Contact
 
