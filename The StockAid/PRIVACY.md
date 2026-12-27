@@ -12,7 +12,7 @@ User preferences (colour theme, header metrics), watchlists, private companies w
 
 ## Network requests
 
-When you search for a ticker or load a company, the app fetches financial data from [Financial Modeling Prep](https://financialmodelingprep.com) via a Cloudflare Worker proxy. These requests contain only the stock symbol you queried — no user identifiers, account information, or device data are included or logged. Tickers in your watchlists and portfolios are requested the same way to show their prices and logos. If you add a website to a private company, that website address goes to Google's icon service to load its logo.
+When you search for a ticker or load a company, the app fetches financial data from [Financial Modeling Prep](https://financialmodelingprep.com) via a Cloudflare Worker proxy. These requests contain only the stock symbol you queried — no user identifiers, account information, or device data are included or logged. Tickers in your watchlists and portfolios are requested the same way to show their prices and logos. If you add a website to a private company, that website address goes to Google's icon service to load its logo. Live cryptocurrency prices come straight from Coinbase: while a coin is on screen, your device connects to Coinbase's public price feed, so Coinbase receives your IP address and which coins are being shown, but no account, amounts or notes.
 
 ## News feed
 
@@ -25,6 +25,7 @@ When you use Aid, your chat messages, the ticker you have open, your watchlists 
 ## Third-party services
 
 - **Financial Modeling Prep** — data provider. Subject to their own [privacy policy](https://financialmodelingprep.com/privacy-policy).
+- **Coinbase** — live cryptocurrency prices, straight to your device. Subject to their own [privacy policy](https://www.coinbase.com/legal/privacy).
 - **Cloudflare Workers AI** — answers Aid's chat. Subject to Cloudflare's [privacy policy](https://www.cloudflare.com/privacypolicy/).
 - **Google Gemini API** — Aid's web search, fallback answers and voice transcription. Subject to Google's [Gemini API terms](https://ai.google.dev/gemini-api/terms) and [privacy policy](https://policies.google.com/privacy).
 - **SEC EDGAR** — public company filings data, sourced directly from the U.S. Securities and Exchange Commission (sec.gov/edgar). No privacy policy applies since these are public records.
