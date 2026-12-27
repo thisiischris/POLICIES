@@ -8,11 +8,11 @@ StockAid has no accounts and does not collect your name, email or other identifi
 
 ## What we store
 
-User preferences (colour theme, header metrics), watchlists, private companies with their notes, and portfolios are saved **locally on your device** using encrypted storage (Expo SecureStore). They leave your device only when you ask Aid something (see below).
+User preferences (colour theme, header metrics), watchlists, private companies with their notes, and portfolios are saved **locally on your device** using encrypted storage (Expo SecureStore). Your notes, portfolios, and how you organise your lists leave your device only when you ask Aid something (see below). Tickers, and the website of a private company, are also used to load prices and logos, as described next.
 
 ## Network requests
 
-When you search for a ticker or load a company, the app fetches financial data from [Financial Modeling Prep](https://financialmodelingprep.com) via a Cloudflare Worker proxy. These requests contain only the stock symbol you queried — no user identifiers, account information, or device data are included or logged.
+When you search for a ticker or load a company, the app fetches financial data from [Financial Modeling Prep](https://financialmodelingprep.com) via a Cloudflare Worker proxy. These requests contain only the stock symbol you queried — no user identifiers, account information, or device data are included or logged. Tickers in your watchlists and portfolios are requested the same way to show their prices and logos. If you add a website to a private company, that website address goes to Google's icon service to load its logo.
 
 ## News feed
 
@@ -20,7 +20,7 @@ The Feed page loads its headlines through the same proxy. The request says nothi
 
 ## Aid (AI chat)
 
-When you use Aid, your chat messages, the ticker you have open, your watchlists with their sections and screens, the private companies you added with their websites and notes, your saved portfolios (holdings, folders, percentages and dollar amounts) and the app's valuation results go through the Cloudflare Worker proxy to Cloudflare Workers AI, which answers Aid's chat. Cloudflare lists this model as zero data retention. When Aid searches the web, the search query goes to Google's Gemini API with Google Search; Gemini also answers if Workers AI fails. All of this goes with every question, so Aid can answer about it. If you don't use Aid, none of it is sent. If you use the mic, your phone's own speech recognition turns your words into text on the device, and no audio leaves your phone. On phones or app versions that can't do that, the voice recording goes the same way to Gemini to be turned into text, and is deleted from your device once sent. The chat history is saved on your device and can be cleared with NEW. On Gemini's free tier, Google may use and review prompts to improve its products.
+When you use Aid, your chat messages, the ticker you have open, your watchlists with their sections and screens, the private companies you added with their websites and notes, your saved portfolios (holdings, folders, percentages and dollar amounts) and the app's valuation results go through the Cloudflare Worker proxy to Cloudflare Workers AI, which answers Aid's chat. Cloudflare lists this model as zero data retention. When Aid searches the web, the search query goes to Google's Gemini API with Google Search; Gemini also answers if Workers AI fails. All of this goes with every question, so Aid can answer about it. If you don't use Aid, your notes, portfolio amounts and list names are never sent. If you use the mic, your phone's own speech recognition turns your words into text on the device, and no audio leaves your phone. On phones or app versions that can't do that, the voice recording goes the same way to Gemini to be turned into text, and is deleted from your device once sent. The chat history is saved on your device and can be cleared with NEW. On Gemini's free tier, Google may use and review prompts to improve its products.
 
 ## Third-party services
 
