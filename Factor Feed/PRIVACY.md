@@ -22,6 +22,7 @@ The App persists data locally using the platform’s AsyncStorage (and similar m
 
 - **Appearance and layout:** theme (light/dark) and related UI preferences.
 - **Macro and economy preferences:** which indicators you track, section order, overview customization, optional notes you attach to indicators, date-range selections, sparkline time ranges, and related display settings.
+- **Optional questions about you:** if you choose to answer them, what you own, whether you rent or own your home, whether you plan to buy one and whether you carry a card balance. These answers are stored only on your device; the App never sends them to us or anyone else.
 - **Terminal preferences:** which terminal categories and widgets you enable.
 - **Lists and UI state:** for example, pinned U.S. states and view modes where the App provides those controls.
 - **Cached responses:** the App uses TanStack Query with a persisted cache (macro and market payloads you have already fetched) so charts and figures can render from the last known good data. Cache entries are bounded by age and version as configured in the App.
