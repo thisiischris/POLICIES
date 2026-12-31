@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**Effective Date: December 30, 2026**
+**Effective Date: December 31, 2026**
 
 Factor Feed does not require a user account. Most preferences and cached data stay on your device; uninstalling the App removes that local data. If you enabled push notifications, we also stored a device push token and alert preferences on our servers so delivery could work — turn off Notification Alerts in Settings (or revoke system notification permission) to stop using that token, and email factorfeed@signatureapps.app or use Contact Support in Settings if you want confirmation of server-side deletion beyond uninstall.
 
@@ -40,7 +40,7 @@ Standard web servers and cloud platforms may automatically process technical met
 
 ## Notifications
 
-When you turn on Notification Alerts (or leave granular alert types enabled) and grant the operating system’s notification permission, the App obtains an Expo push token and sends it, together with your on/off preferences for each alert category, to our backend API on Cloudflare Workers using the same publishable API key as other API calls. Tokens are stored in our database only so we can deliver the notifications you asked for.
+When you turn on Notification Alerts (or leave granular alert types enabled) and grant the operating system’s notification permission, the App obtains an Expo push token and sends it, together with a random install identifier, your platform, the App version, whether you have Factor Feed Pro, the look and the light or dark theme you use, and your alert settings (which alerts are on, the indicators and limits of your threshold alerts, and your quiet hours), to our backend API on Cloudflare Workers using the same publishable API key as other API calls. If alerts are off, current versions still send these details, without the token, each time you open the App. Tokens are stored in our database only so we can deliver the notifications you asked for. When a number passes one of your threshold alerts, the App tells our backend too, which checks it against your limits and sends the alert, or holds it until your quiet hours end. So that nothing is sent twice, our backend keeps a record for your device of each notification it handles, sent or not: what it is about (such as a number or a release) and its date, whether it waits for your quiet hours to end, when we made the record and last tried to send it, how many times we tried, and whether Expo accepted it. It deletes the notification’s text once it is sent or given up on, about a day later at most. It deletes the record 7 days after its last change (400 days for a threshold alert), or when it deletes the record of your device.
 
 Push delivery is relayed through Expo’s push notification service, which in turn uses Apple (APNs) on iOS and Google (FCM) on Android. Expo and those providers process technical identifiers needed to deliver messages; see their respective privacy notices for details.
 
@@ -87,7 +87,7 @@ We use industry-standard transport security (HTTPS) for network calls. API keys 
 
 ## Changes to this Policy
 
-We may update this Privacy Policy from time to time to reflect changes in the App, legal requirements, or data practices. When we make material changes, we will revise the Effective Date at the top of this Privacy Policy (currently December 30, 2026). Continued use of the App after an update constitutes acceptance of the revised Policy where permitted by law.
+We may update this Privacy Policy from time to time to reflect changes in the App, legal requirements, or data practices. When we make material changes, we will revise the Effective Date at the top of this Privacy Policy (currently December 31, 2026). Continued use of the App after an update constitutes acceptance of the revised Policy where permitted by law.
 
 ## Contact
 
